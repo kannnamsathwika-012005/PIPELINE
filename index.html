@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Secure Bank - CI/CD Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #0a3d62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #1e3799;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .container {
+            padding: 40px;
+            text-align: center;
+        }
+        .card {
+            display: inline-block;
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #0a3d62;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        button {
+            background-color: #1e3799;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0c2461;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏦 Secure Bank</h1>
+    <p>CI/CD Workshop Demo Project</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Accounts</a>
+    <a href="#">Loans</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome to Secure Bank</h2>
+    <p>This project is deployed using a CI/CD pipeline with GitHub Actions.</p>
+
+    <div class="card">
+        <h3>Check Balance</h3>
+        <p>View your account balance securely.</p>
+        <button onclick="alert('Balance: $10,000')">View Balance</button>
+    </div>
+
+    <div class="card">
+        <h3>Transfer Money</h3>
+        <p>Transfer funds safely and instantly.</p>
+        <button onclick="alert('Transfer Successful!')">Transfer</button>
+    </div>
+
+    <div class="card">
+        <h3>Loan Services</h3>
+        <p>Apply for loans with low interest rates.</p>
+        <button onclick="alert('Loan Application Submitted!')">Apply Now</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Secure Bank | CI/CD Banking Project</p>
+</footer>
+
+</body>
+</html>
